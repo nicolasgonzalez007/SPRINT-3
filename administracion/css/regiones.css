@@ -1,0 +1,34 @@
+#ctn-regiones {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+    gap: 0.75rem;
+}
+
+.tarjeta-region {
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+}
+
+.tarjeta-region p {
+    margin: 0;
+}
+
+.tarjeta-region .botonAdmin {
+    align-self: flex-start;
+    margin-top: auto;
+}
+
+.banderasListado,
+.banderasEstaticas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.55rem;
+}
+
+.banderasListado img,
+.banderasEstaticas img {
+    width: min(3.75rem, 28%);
+    aspect-ratio: 3 / 2;
+    object-fit: contain;
+}
